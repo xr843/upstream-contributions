@@ -5,6 +5,7 @@
 
 | Project | Stars | PR | Description |
 |---------|-------|----|-------------|
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ![](https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=flat-square&label=) | [#15728](https://github.com/CherryHQ/cherry-studio/pull/15728) | fix(azure): respect user-configured apiVersion in URL preview (#11691) |
 | [garak](https://github.com/NVIDIA/garak) | ![](https://img.shields.io/github/stars/NVIDIA/garak?style=flat-square&label=) | [#1892](https://github.com/NVIDIA/garak/pull/1892) | fix(rest): clear error when response_json_field matches a non-text re... |
 | [haidian](https://github.com/open-city-ai/haidian) | ![](https://img.shields.io/github/stars/open-city-ai/haidian?style=flat-square&label=) | [#2729](https://github.com/open-city-ai/haidian/pull/2729) | feat(two-way-line): 深色通栏首屏 + 顶部导航 + 语言切换，并修掉数据条的字号错位 (v1.10) |
 | [haidian](https://github.com/open-city-ai/haidian) |  | [#2541](https://github.com/open-city-ai/haidian/pull/2541) | docs(geometry): 登记公告命名边界街道的 OSM 中线交叉核对（逐纬度配对，533–898 m） |
@@ -20,7 +21,6 @@
 | Project | Stars | PR | Description |
 |---------|-------|----|-------------|
 | [LiteLLM](https://github.com/BerriAI/litellm) | ![](https://img.shields.io/github/stars/BerriAI/litellm?style=flat-square&label=) | [#31489](https://github.com/BerriAI/litellm/pull/31489) | fix(exceptions): stop leaking stack traces / internal file paths in A... |
-| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ![](https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=flat-square&label=) | [#15728](https://github.com/CherryHQ/cherry-studio/pull/15728) | fix(azure): respect user-configured apiVersion in URL preview (#11691) |
 | [garak](https://github.com/NVIDIA/garak) | ![](https://img.shields.io/github/stars/NVIDIA/garak?style=flat-square&label=) | [#1894](https://github.com/NVIDIA/garak/pull/1894) | probe: add sandwich multilingual jailbreak probe (random variant) |
 | [garak](https://github.com/NVIDIA/garak) |  | [#1893](https://github.com/NVIDIA/garak/pull/1893) | detectors: add fullmatch matchtype and strip option to StringDetector |
 | [garak](https://github.com/NVIDIA/garak) |  | [#1891](https://github.com/NVIDIA/garak/pull/1891) | feat: add MCP tool-use security probes (probes.tooluse) (#1872) |
