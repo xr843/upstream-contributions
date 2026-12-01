@@ -7,6 +7,7 @@
 |---------|-------|----|-------------|
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ![](https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=flat-square&label=) | [#15728](https://github.com/CherryHQ/cherry-studio/pull/15728) | fix(azure): respect user-configured apiVersion in URL preview (#11691) |
 | [garak](https://github.com/NVIDIA/garak) | ![](https://img.shields.io/github/stars/NVIDIA/garak?style=flat-square&label=) | [#1892](https://github.com/NVIDIA/garak/pull/1892) | fix(rest): clear error when response_json_field matches a non-text re... |
+| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | ![](https://img.shields.io/github/stars/DeanChensj/jiangshan-map?style=flat-square&label=) | [#625](https://github.com/DeanChensj/jiangshan-map/pull/625) | data(sources): cite Xuanzang's 12-stop journey and profile (Ciensizhu... |
 | [haidian](https://github.com/open-city-ai/haidian) | ![](https://img.shields.io/github/stars/open-city-ai/haidian?style=flat-square&label=) | [#2729](https://github.com/open-city-ai/haidian/pull/2729) | feat(two-way-line): 深色通栏首屏 + 顶部导航 + 语言切换，并修掉数据条的字号错位 (v1.10) |
 | [haidian](https://github.com/open-city-ai/haidian) |  | [#2541](https://github.com/open-city-ai/haidian/pull/2541) | docs(geometry): 登记公告命名边界街道的 OSM 中线交叉核对（逐纬度配对，533–898 m） |
 | [haidian](https://github.com/open-city-ai/haidian) |  | [#2533](https://github.com/open-city-ai/haidian/pull/2533) | feat(two-way-line): 让「对开协议」在展示页里当场跑起来——页内实时推演 + 可亲手弄红的闸门 (v1.9) |
