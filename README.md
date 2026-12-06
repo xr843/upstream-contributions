@@ -6,7 +6,8 @@
 | Project | Stars | PR | Description |
 |---------|-------|----|-------------|
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ![](https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=flat-square&label=) | [#15728](https://github.com/CherryHQ/cherry-studio/pull/15728) | fix(azure): respect user-configured apiVersion in URL preview (#11691) |
-| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | ![](https://img.shields.io/github/stars/DeanChensj/jiangshan-map?style=flat-square&label=) | [#683](https://github.com/DeanChensj/jiangshan-map/pull/683) | data(sources): cite the first transmission of Buddhism (Yi Cun, White... |
+| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | ![](https://img.shields.io/github/stars/DeanChensj/jiangshan-map?style=flat-square&label=) | [#706](https://github.com/DeanChensj/jiangshan-map/pull/706) | data(sources): cite 4 Tang and Yuan Buddhist records (Han Yu, Xiangsh... |
+| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) |  | [#683](https://github.com/DeanChensj/jiangshan-map/pull/683) | data(sources): cite the first transmission of Buddhism (Yi Cun, White... |
 | [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) |  | [#658](https://github.com/DeanChensj/jiangshan-map/pull/658) | data(sources): cite 6 Northern Wei Buddhist records (Weishu Shi Lao Z... |
 | [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) |  | [#638](https://github.com/DeanChensj/jiangshan-map/pull/638) | fix(lore): correct Xuanzang journey quotes and age against Ciensizhua... |
 | [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) |  | [#625](https://github.com/DeanChensj/jiangshan-map/pull/625) | data(sources): cite Xuanzang's 12-stop journey and profile (Ciensizhu... |
@@ -29,5 +30,6 @@
 | [garak](https://github.com/NVIDIA/garak) |  | [#1893](https://github.com/NVIDIA/garak/pull/1893) | detectors: add fullmatch matchtype and strip option to StringDetector |
 | [garak](https://github.com/NVIDIA/garak) |  | [#1891](https://github.com/NVIDIA/garak/pull/1891) | feat: add MCP tool-use security probes (probes.tooluse) (#1872) |
 | [deepeval](https://github.com/confident-ai/deepeval) | ![](https://img.shields.io/github/stars/confident-ai/deepeval?style=flat-square&label=) | [#2812](https://github.com/confident-ai/deepeval/pull/2812) | feat(metrics): add AdversarialRobustnessMetric (RoMA-based) (#2150) |
+| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | ![](https://img.shields.io/github/stars/DeanChensj/jiangshan-map?style=flat-square&label=) | [#711](https://github.com/DeanChensj/jiangshan-map/pull/711) | fix(lore): separate Xiangshan Temple restoration from the later 'Laym... |
 <!-- CONTRIBUTIONS:END -->
 
