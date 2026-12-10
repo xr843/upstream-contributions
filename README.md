@@ -5,7 +5,8 @@
 
 | Project | Stars | PR | Description |
 |---------|-------|----|-------------|
-| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | ![](https://img.shields.io/github/stars/DeanChensj/jiangshan-map?style=flat-square&label=) | [#711](https://github.com/DeanChensj/jiangshan-map/pull/711) | fix(lore): separate Xiangshan Temple restoration from the later 'Laym... |
+| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | ![](https://img.shields.io/github/stars/DeanChensj/jiangshan-map?style=flat-square&label=) | [#764](https://github.com/DeanChensj/jiangshan-map/pull/764) | data(sources): cite 4 Tibet and Dunhuang records (Changqing treaty, D... |
+| [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) |  | [#711](https://github.com/DeanChensj/jiangshan-map/pull/711) | fix(lore): separate Xiangshan Temple restoration from the later 'Laym... |
 | [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) |  | [#706](https://github.com/DeanChensj/jiangshan-map/pull/706) | data(sources): cite 4 Tang and Yuan Buddhist records (Han Yu, Xiangsh... |
 | [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) |  | [#683](https://github.com/DeanChensj/jiangshan-map/pull/683) | data(sources): cite the first transmission of Buddhism (Yi Cun, White... |
 | [jiangshan-map](https://github.com/DeanChensj/jiangshan-map) |  | [#658](https://github.com/DeanChensj/jiangshan-map/pull/658) | data(sources): cite 6 Northern Wei Buddhist records (Weishu Shi Lao Z... |
